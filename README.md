@@ -1,3 +1,4 @@
+Dionis · Software Engineer · Spring Boot · React · Laravel · Tanzania
 # 💫 About Me:
 🔭 I’m currently working on being the next Elon Musk<br>👯 I’m looking to collaborate on any coding project<br>🤝 I’m looking for help with getting some sleep<br>🌱 I’m currently learning how to be human<br>💬 Ask me about gaming<br>⚡ Fun fact "Code whispers, chaos follows"
 
